@@ -1,0 +1,8 @@
+bottle
+brick
+china
+paper cup1
+paper cup2
+paper cup3
+pebble
+potato

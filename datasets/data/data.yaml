@@ -1,0 +1,12 @@
+path: "/home/liuwei/下载/data"
+train: images/train
+val: images/val
+names:
+  0: "bottle"
+  1: "brick"
+  2: "china"
+  3: "paper cup1"
+  4: "paper cup2"
+  5: "paper cup3"
+  6: "pebble"
+  7: "potato"

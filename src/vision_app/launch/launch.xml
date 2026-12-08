@@ -1,0 +1,24 @@
+<launch>
+    <arg name="log_dir" default="/home/liuwei/invc_vision/results"/>
+    <set_env name="INVC_LOG_DIR" value="$(var log_dir)"/>
+    <arg name="port" default="/dev/ttyACM0"/>
+    <arg name="camera" default="4"/>
+    <arg name="device" default="xpu:0"/>
+    <arg name="model" default="/home/liuwei/invc_vision/runs/detect/train-10/weights/best.pt"/>
+    <set_env name="INVC_CAMERA" value="$(var camera)"/>
+    <set_env name="INVC_DEVICE" value="$(var device)"/>
+    <set_env name="INVC_MODEL" value="$(var model)"/>
+
+    <!-- C++：跟踪、测速、串口 -->
+    <node pkg="vision_app"
+          exec="control_node"
+          output="both">
+        <param name="port" value="$(var port)"/>
+        <param name="log_dir" value="$(var log_dir)"/>
+    </node>
+
+  
+    <executable
+        cmd="/home/liuwei/Projects/yolo/.venv/bin/python -u /home/liuwei/invc_vision/src/vision_app/camera_node.py"
+        output="both"/>
+</launch>

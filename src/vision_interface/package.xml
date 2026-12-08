@@ -1,0 +1,19 @@
+<?xml version="1.0"?>  <!--文件开头xml声明 -->
+<package format="3">
+  <name>vision_interface</name>
+  <version>0.0.1</version>
+  <description>Detection message definitions</description>
+
+  <maintainer email="liuwei@example.com">liuwei</maintainer>
+  <license>TODO</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend> <!--构建这个包使用的工具-->
+  <build_depend>rosidl_default_generators</build_depend>  <!--构建这个包所需依赖，构建时生成消息代码 -->
+  <exec_depend>rosidl_default_runtime</exec_depend>  <!--运行这个包所需依赖-->
+
+  <member_of_group>rosidl_interface_packages</member_of_group> <!--声明这是消息接口包-->
+
+  <export>
+    <build_type>ament_cmake</build_type>  <!--声明这个包使用ament_cmake构建 -->
+  </export>
+</package>
